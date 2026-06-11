@@ -1,4 +1,4 @@
-# livelog
+# livelog project
 A Django Channels example project to demonstrate the ASGI use case.
 
 ## linked post
